@@ -180,7 +180,7 @@ MIT
 
 ## Author
 
-Your Name
+Ajay G ([@ajayreddy510](https://github.com/ajayreddy510))
 
 ## Support
 
